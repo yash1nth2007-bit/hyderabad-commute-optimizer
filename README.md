@@ -45,7 +45,6 @@ hyderabad-commute-optimizer/
 ├── docs/
 │   └── screenshots/              # Live demo screenshots (Member 5)
 ├── src/
-│   ├── __init__.py
 │   ├── search_and_csp.py         # Member 2: UCS, A* Search, CSP Checker & Backtracking
 │   ├── rules_and_planner.py      # Member 3: KB Loader, Forward Chaining, State Space Plan
 │   └── uncertainty_ml.py         # Member 4: Bayesian Network (CPT), Decision Tree Classifier
