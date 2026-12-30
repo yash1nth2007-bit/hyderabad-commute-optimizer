@@ -27,11 +27,11 @@ This project models Hyderabad's transit network as an **intelligent multi-modal 
 
 | Member | Name & Roll No | Role | Assigned Files |
 | :--- | :--- | :--- | :--- |
-| **Member 1** | `[Member 1 Name - Roll No]` | Docs, Agent Formulation & Repo Setup | `src/__init__.py`, `requirements.txt`, `README.md` |
-| **Member 2** | `[Member 2 Name - Roll No]` | Search & CSP Core Engineer | `src/search_and_csp.py` |
-| **Member 3** | `[Member 3 Name - Roll No]` | Knowledge Base, Rules & Planner | `data/stations_kb.json`, `src/rules_and_planner.py` |
-| **Member 4** | `[Member 4 Name - Roll No]` | Uncertainty, ML & Interactive UI | `data/commute_history.csv`, `src/uncertainty_ml.py`, `app.py` |
-| **Member 5** | `[Member 5 Name - Roll No]` | Testing, Validation & Ethics Review | `test_cases.md`, `docs/screenshots/` |
+| **Member 1** | `[B.YASHWANTH - 252U1R8011]` | Docs, Agent Formulation & Repo Setup | `src/requirements.txt`, `README.md` |
+| **Member 2** | `[B. PARDHU - 252U1R8012]` | Search & CSP Core Engineer | `src/search_and_csp.py` |
+| **Member 3** | `[C RADHIKA - 252U1R8013]` | Knowledge Base, Rules & Planner | `data/stations_kb.json`, `src/rules_and_planner.py` |
+| **Member 4** | `[D. GOWTHAM YADAV - 252U1R8017]` | Uncertainty, ML & Interactive UI | `data/commute_history.csv`, `src/uncertainty_ml.py`, `app.py` |
+| **Member 5** | `[G AMITHA - 252U1R8022]` | Testing, Validation & Ethics Review | `test_cases.md`, `docs/screenshots/` |
 
 ---
 
